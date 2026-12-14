@@ -1,5 +1,5 @@
 // Ksenija Demcenko 251RDC083
-// Resources used: Claude (Anthropic, Claude Code) - link: <paste conversation link>; A Tour of Go; Go standard library docs (sync, strconv, strings, math)
+// Resources used: Claude Opus 5.5 (Anthropic, Claude Code app) - conversation log: https://github.com/Ksenija-D/gosort-lab/blob/main/AI_CONVERSATION.md; A Tour of Go; Go standard library docs (sync, strconv, strings, fmt)
 
 package main
 
@@ -21,7 +21,7 @@ const (
 // SortChunk (in given.go); merging is your own code.
 
 // AI (Claude): prompt "implement the 7 functions in gosort.go for the
-// Concurrent Chunk Sorting lab" Link: <paste conversation link>
+// Concurrent Chunk Sorting lab" Link: https://github.com/Ksenija-D/gosort-lab/blob/main/AI_CONVERSATION.md
 //   All functions below were written with Claude's help.
 
 // ChunkCount returns how many chunks n numbers are split into:
